@@ -58,9 +58,19 @@ equals `period_q`.
 and `pwm_o` and `period_end` are low from that edge on. A period in progress is abandoned. The
 next edge with `en == 1` starts a new period as described above.
 
-**Outputs are registered.** `pwm_o` and `period_end` come from flip-flops, so they show the state
-of the cycle after the edge that set it: in the first cycle of a period, `pwm_o` is high when
-`duty_q > 0`.
+**Output timing.** pwm_o and period_end come from flip-flops. They are updated on the same
+rising edge as the counter, from the counter's *new* value, so in every cycle they match the
+counter value of that same cycle, with no extra cycle of delay. In the first cycle of a period
+(counter 0), pwm_o is already high when duty_q > 0.
+
+Example: period = 3 and duty = 2, so a period lasts 4 cycles and the output is high for 2 of
+them:
+
+| Cycle of the period | 0 | 1 | 2 | 3 | 0 (next period) |
+|---|---|---|---|---|---|
+| Counter | 0 | 1 | 2 | 3 | 0 |
+| pwm_o | 1 | 1 | 0 | 0 | 1 |
+| period_end | 0 | 0 | 0 | 1 | 0 |
 
 ## Reset Behavior
 
