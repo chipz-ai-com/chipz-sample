@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "artifacts": {
+    "mas.md": [
+      {
+        "hash": "c3c47766871af79f",
+        "built_from": {
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "at": "2026-12-14T10:11:03.194Z",
+        "by": "stage"
+      }
+    ],
+    "tasks.md": [
+      {
+        "hash": "0a07cd02ee68692c",
+        "built_from": {
+          "mas.md": "5e636124ec62c466",
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "at": "2026-12-14T10:11:45.052Z",
+        "by": "stage"
+      }
+    ],
+    "T-001": [
+      {
+        "hash": "5f854524d234e367",
+        "built_from": {
+          "mas.md": "5e636124ec62c466",
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "files": {
+          "chipz/fifo_fwft/rtl/fifo_fwft.v": "b90e97f1791beeec"
+        },
+        "ports": {},
+        "at": "2026-12-14T10:12:55.446Z",
+        "by": "stage"
+      }
+    ],
+    "T-002": [
+      {
+        "hash": "81d2e6739e387730",
+        "built_from": {
+          "mas.md": "5e636124ec62c466",
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "files": {
+          "chipz/fifo_fwft/rtl/fifo_fwft.v": "eb28af69b8a062bd"
+        },
+        "ports": {},
+        "at": "2026-12-14T10:13:53.563Z",
+        "by": "stage"
+      }
+    ],
+    "T-003": [
+      {
+        "hash": "e32550618a2569a6",
+        "built_from": {
+          "mas.md": "5e636124ec62c466",
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "files": {
+          "chipz/fifo_fwft/rtl/fifo_fwft.v": "ce56820162f92ad1"
+        },
+        "ports": {},
+        "at": "2026-12-14T10:14:51.674Z",
+        "by": "stage"
+      }
+    ],
+    "T-004": [
+      {
+        "hash": "49f566256b76bf67",
+        "built_from": {
+          "mas.md": "5e636124ec62c466",
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "files": {
+          "chipz/fifo_fwft/rtl/fifo_fwft.v": "8af9bfb035718ad2"
+        },
+        "ports": {},
+        "at": "2026-12-14T10:15:49.786Z",
+        "by": "stage"
+      }
+    ],
+    "T-005": [
+      {
+        "hash": "0b13809fcec8e0b7",
+        "built_from": {
+          "mas.md": "5e636124ec62c466",
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "files": {
+          "chipz/fifo_fwft/rtl/fifo_fwft.v": "44f6ab30329ebf37"
+        },
+        "ports": {},
+        "at": "2026-12-14T10:16:47.906Z",
+        "by": "stage"
+      }
+    ],
+    "T-006": [
+      {
+        "hash": "31563568649a2e8d",
+        "built_from": {
+          "mas.md": "5e636124ec62c466",
+          "spec.md": "07a0b6c10f94cf8f"
+        },
+        "files": {
+          "chipz/fifo_fwft/rtl/fifo_fwft.v": "4a12b4cbaf8ccffd"
+        },
+        "ports": {},
+        "at": "2026-12-14T10:17:44.017Z",
+        "by": "stage"
+      }
+    ]
+  }
+}

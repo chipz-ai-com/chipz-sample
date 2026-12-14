@@ -1,0 +1,11 @@
+# Chipz's local repo index
+.chipz_index/
+
+# Simulation and build output
+__pycache__/
+sim_build/
+results.xml
+coverage.dat
+coverage.info
+*.vcd
+*.fst
